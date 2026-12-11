@@ -1,3 +1,5 @@
+/// <reference types="vitest" />
+
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import svgrPlugin from 'vite-plugin-svgr';
@@ -35,6 +37,12 @@ export default defineConfig({
 		open: true,
 		strictPort: false,
 		port: 3000
+	},
+	test: {
+		globals: true,
+		environment: 'jsdom',
+		setupFiles: './src/test/setup.ts',
+		css: true,
 	},
 	define: {
 		'import.meta.env.VITE_PORT': JSON.stringify(process.env.PORT || 3000),
@@ -75,5 +83,5 @@ export default defineConfig({
 				'.js': 'jsx'
 			}
 		}
-	}
+	},
 });
