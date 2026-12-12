@@ -17,20 +17,23 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '22' # حتماً با نسخه لوکال تو یکی باشه
+          node-version: '22'
           cache: 'npm'
 
       - name: Install dependencies
-        # اگه npm ci خطا داد، با npm install جایگزینش کن (موقت)
         run: npm install
 
       - name: Lint
         run: npm run lint
 
       - name: Test
-        # از --run استفاده کن تا تست‌ها یه بار اجرا بشن و تموم شن
         run: npm test -- --run
 
       - name: Build
-        # برای اینکه tsc جلوی build رو نگیره، مستقیم vite build رو صدا بزن
         run: npx vite build
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: build
+          path: build/
