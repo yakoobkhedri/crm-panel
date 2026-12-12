@@ -5,8 +5,8 @@ import clsx from 'clsx';
 import { useRef } from 'react';
 import { Draggable, Droppable } from '@hello-pangea/dnd';
 import _ from 'lodash';
-import DealAddCard from '../Deal-card/DealAddCard';
-import DealCard from '../Deal-card/DealCard';
+import DealAddCard from '../deal-card/DealAddCard';
+import DealCard from '../deal-card/DealCard';
 import DealListHeader from './DealListHeader';
 import { useGetDealDealLists } from '../../../../api/hooks/lists/useGetDealDealLists';
 
