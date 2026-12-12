@@ -8,7 +8,7 @@ export function useCreateDealDeal() {
 	return useMutation({
 		mutationFn: DealApiService.createDealDeal,
 		onSuccess: () => {
-          queryClient.invalidateQueries({ queryKey: getDealDealQueryKey() });
+			queryClient.invalidateQueries({ queryKey: getDealDealQueryKey() });
 		}
 	});
 }

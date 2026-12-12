@@ -11,7 +11,6 @@ import FuseLoading from '@fuse/core/FuseLoading';
 import useNavigate from '@fuse/hooks/useNavigate';
 import { useProductsList } from '../../api/hooks/useProductsList';
 import { useDeleteProduct } from '../../api/hooks/useDeleteProduct';
-import ProductForm from '../ui/ProductForm';
 import ProductCard from '../ui/ProductCard';
 import ProductSidebarContent from '../ui/ProductSidebarContent';
 

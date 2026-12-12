@@ -2,7 +2,6 @@ import { api } from '@/utils/api';
 import { Deal, DealMember, DealList, DealLabel, DealCard } from '../types';
 import DealModel from '../models/DealModel';
 import CardModel from '../models/CardModel';
-import reorder, { reorderQuoteMap } from '../../lib/utils/reorder';
 
 export const DealApiService = {
 	// Members API

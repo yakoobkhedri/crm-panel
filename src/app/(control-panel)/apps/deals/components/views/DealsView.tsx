@@ -6,7 +6,8 @@ import FuseLoading from '@fuse/core/FuseLoading';
 import PageBreadcrumb from 'src/components/PageBreadcrumb';
 import DealItem from '../ui/deals/BoardItem';
 import NewDealItem from '../ui/deals/NewBoardItem';
-import { useGetDealDeal } from "../../api/hooks/deals/useGetDealDeal";
+import { useGetDealDeal } from '../../api/hooks/deals/useGetDealDeal';
+
 /**
  * The Deal Deals component.
  */

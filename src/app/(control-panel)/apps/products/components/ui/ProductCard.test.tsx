@@ -23,7 +23,10 @@ describe('ProductCard', () => {
 	it('should render product name', () => {
 		render(
 			<ThemeProvider theme={theme}>
-				<ProductCard product={mockProduct} onDelete={vi.fn()} />
+				<ProductCard
+					product={mockProduct}
+					onDelete={vi.fn()}
+				/>
 			</ThemeProvider>
 		);
 		expect(screen.getByText('طراحی وب‌سایت')).toBeInTheDocument();
@@ -32,7 +35,10 @@ describe('ProductCard', () => {
 	it('should render product price', () => {
 		render(
 			<ThemeProvider theme={theme}>
-				<ProductCard product={mockProduct} onDelete={vi.fn()} />
+				<ProductCard
+					product={mockProduct}
+					onDelete={vi.fn()}
+				/>
 			</ThemeProvider>
 		);
 		expect(screen.getByText(/5,000,000/)).toBeInTheDocument();
@@ -42,7 +48,10 @@ describe('ProductCard', () => {
 		const onDelete = vi.fn();
 		render(
 			<ThemeProvider theme={theme}>
-				<ProductCard product={mockProduct} onDelete={onDelete} />
+				<ProductCard
+					product={mockProduct}
+					onDelete={onDelete}
+				/>
 			</ThemeProvider>
 		);
 

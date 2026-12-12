@@ -19,7 +19,9 @@ const dealsApi = [
 		const api = mockApi('deals_members');
 		const { id } = params as Record<string, string>;
 		const item = await api.find(id);
+
 		if (!item) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(item);
 	}),
 	http.put('/api/mock/deals/members/:id', async ({ params, request }) => {
@@ -27,14 +29,18 @@ const dealsApi = [
 		const { id } = params as Record<string, string>;
 		const data = (await request.json()) as Record<string, unknown>;
 		const updatedItem = await api.update(id, data);
+
 		if (!updatedItem) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(updatedItem);
 	}),
 	http.delete('/api/mock/deals/members/:id', async ({ params }) => {
 		const api = mockApi('deals_members');
 		const { id } = params as Record<string, string>;
 		const result = await api.delete([id]);
+
 		if (!result.success) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json({ message: 'Deleted successfully' });
 	}),
 
@@ -55,7 +61,9 @@ const dealsApi = [
 		const api = mockApi('deals_lists');
 		const { id } = params as Record<string, string>;
 		const item = await api.find(id);
+
 		if (!item) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(item);
 	}),
 	http.put('/api/mock/deals/lists/:id', async ({ params, request }) => {
@@ -63,14 +71,18 @@ const dealsApi = [
 		const { id } = params as Record<string, string>;
 		const data = (await request.json()) as Record<string, unknown>;
 		const updatedItem = await api.update(id, data);
+
 		if (!updatedItem) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(updatedItem);
 	}),
 	http.delete('/api/mock/deals/lists/:id', async ({ params }) => {
 		const api = mockApi('deals_lists');
 		const { id } = params as Record<string, string>;
 		const result = await api.delete([id]);
+
 		if (!result.success) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json({ message: 'Deleted successfully' });
 	}),
 
@@ -91,7 +103,9 @@ const dealsApi = [
 		const api = mockApi('deals_labels');
 		const { id } = params as Record<string, string>;
 		const item = await api.find(id);
+
 		if (!item) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(item);
 	}),
 	http.put('/api/mock/deals/labels/:id', async ({ params, request }) => {
@@ -99,14 +113,18 @@ const dealsApi = [
 		const { id } = params as Record<string, string>;
 		const data = (await request.json()) as Record<string, unknown>;
 		const updatedItem = await api.update(id, data);
+
 		if (!updatedItem) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(updatedItem);
 	}),
 	http.delete('/api/mock/deals/labels/:id', async ({ params }) => {
 		const api = mockApi('deals_labels');
 		const { id } = params as Record<string, string>;
 		const result = await api.delete([id]);
+
 		if (!result.success) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json({ message: 'Deleted successfully' });
 	}),
 
@@ -127,7 +145,9 @@ const dealsApi = [
 		const api = mockApi('deals_cards');
 		const { id } = params as Record<string, string>;
 		const item = await api.find(id);
+
 		if (!item) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(item);
 	}),
 	http.put('/api/mock/deals/cards/:id', async ({ params, request }) => {
@@ -135,14 +155,18 @@ const dealsApi = [
 		const { id } = params as Record<string, string>;
 		const data = (await request.json()) as Record<string, unknown>;
 		const updatedItem = await api.update(id, data);
+
 		if (!updatedItem) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(updatedItem);
 	}),
 	http.delete('/api/mock/deals/cards/:id', async ({ params }) => {
 		const api = mockApi('deals_cards');
 		const { id } = params as Record<string, string>;
 		const result = await api.delete([id]);
+
 		if (!result.success) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json({ message: 'Deleted successfully' });
 	}),
 
@@ -163,7 +187,9 @@ const dealsApi = [
 		const api = mockApi('deals_boards');
 		const { id } = params as Record<string, string>;
 		const item = await api.find(id);
+
 		if (!item) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(item);
 	}),
 	http.put('/api/mock/deals/items/:id', async ({ params, request }) => {
@@ -171,14 +197,18 @@ const dealsApi = [
 		const { id } = params as Record<string, string>;
 		const data = (await request.json()) as Record<string, unknown>;
 		const updatedItem = await api.update(id, data);
+
 		if (!updatedItem) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(updatedItem);
 	}),
 	http.delete('/api/mock/deals/items/:id', async ({ params }) => {
 		const api = mockApi('deals_boards');
 		const { id } = params as Record<string, string>;
 		const result = await api.delete([id]);
+
 		if (!result.success) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json({ message: 'Deleted successfully' });
 	}),
 	// Boards (Deals)
@@ -198,7 +228,9 @@ const dealsApi = [
 		const api = mockApi('deals_boards');
 		const { id } = params as Record<string, string>;
 		const item = await api.find(id);
+
 		if (!item) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(item);
 	}),
 	http.put('/api/mock/deals/boards/:id', async ({ params, request }) => {
@@ -206,14 +238,18 @@ const dealsApi = [
 		const { id } = params as Record<string, string>;
 		const data = (await request.json()) as Record<string, unknown>;
 		const updatedItem = await api.update(id, data);
+
 		if (!updatedItem) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json(updatedItem);
 	}),
 	http.delete('/api/mock/deals/boards/:id', async ({ params }) => {
 		const api = mockApi('deals_boards');
 		const { id } = params as Record<string, string>;
 		const result = await api.delete([id]);
+
 		if (!result.success) return HttpResponse.json({ message: 'Item not found' }, { status: 404 });
+
 		return HttpResponse.json({ message: 'Deleted successfully' });
 	})
 ];

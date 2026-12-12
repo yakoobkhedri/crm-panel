@@ -11,7 +11,6 @@ import FuseLoading from '@fuse/core/FuseLoading';
 import useNavigate from '@fuse/hooks/useNavigate';
 import { useReportsList } from '../../api/hooks/useReportsList';
 import { useDeleteReport } from '../../api/hooks/useDeleteReport';
-import ReportForm from '../ui/ReportForm';
 import ReportCard from '../ui/ReportCard';
 import ReportSidebarContent from '../ui/ReportSidebarContent';
 

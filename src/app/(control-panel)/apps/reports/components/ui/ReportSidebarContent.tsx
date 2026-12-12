@@ -26,9 +26,7 @@ function ReportSidebarContent({ onClose, onSuccess, isNew = true }: ReportSideba
 						<FuseSvgIcon>{isNew ? 'lucide:plus' : 'lucide:square-pen'}</FuseSvgIcon>
 					</Box>
 					<div>
-						<Typography className="text-lg font-bold">
-							{isNew ? 'گزارش جدید' : 'ویرایش گزارش'}
-						</Typography>
+						<Typography className="text-lg font-bold">{isNew ? 'گزارش جدید' : 'ویرایش گزارش'}</Typography>
 						<Typography
 							color="text.secondary"
 							className="text-sm"

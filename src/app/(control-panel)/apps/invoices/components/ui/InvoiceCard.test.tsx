@@ -34,7 +34,10 @@ describe('InvoiceCard', () => {
 	it('should render invoice number', () => {
 		render(
 			<ThemeProvider theme={theme}>
-				<InvoiceCard invoice={mockInvoice} onDelete={vi.fn()} />
+				<InvoiceCard
+					invoice={mockInvoice}
+					onDelete={vi.fn()}
+				/>
 			</ThemeProvider>
 		);
 		expect(screen.getByText('INV-001')).toBeInTheDocument();
@@ -43,7 +46,10 @@ describe('InvoiceCard', () => {
 	it('should render customer name', () => {
 		render(
 			<ThemeProvider theme={theme}>
-				<InvoiceCard invoice={mockInvoice} onDelete={vi.fn()} />
+				<InvoiceCard
+					invoice={mockInvoice}
+					onDelete={vi.fn()}
+				/>
 			</ThemeProvider>
 		);
 		expect(screen.getByText('علی رضایی')).toBeInTheDocument();
@@ -52,7 +58,10 @@ describe('InvoiceCard', () => {
 	it('should render invoice total', () => {
 		render(
 			<ThemeProvider theme={theme}>
-				<InvoiceCard invoice={mockInvoice} onDelete={vi.fn()} />
+				<InvoiceCard
+					invoice={mockInvoice}
+					onDelete={vi.fn()}
+				/>
 			</ThemeProvider>
 		);
 		expect(screen.getByText(/5,450,000/)).toBeInTheDocument();
@@ -62,7 +71,10 @@ describe('InvoiceCard', () => {
 		const onDelete = vi.fn();
 		render(
 			<ThemeProvider theme={theme}>
-				<InvoiceCard invoice={mockInvoice} onDelete={onDelete} />
+				<InvoiceCard
+					invoice={mockInvoice}
+					onDelete={onDelete}
+				/>
 			</ThemeProvider>
 		);
 

@@ -21,7 +21,10 @@ describe('ReportCard', () => {
 	it('should render report title', () => {
 		render(
 			<ThemeProvider theme={theme}>
-				<ReportCard report={mockReport} onDelete={vi.fn()} />
+				<ReportCard
+					report={mockReport}
+					onDelete={vi.fn()}
+				/>
 			</ThemeProvider>
 		);
 		expect(screen.getByText('گزارش تست')).toBeInTheDocument();
@@ -30,7 +33,10 @@ describe('ReportCard', () => {
 	it('should render report value', () => {
 		render(
 			<ThemeProvider theme={theme}>
-				<ReportCard report={mockReport} onDelete={vi.fn()} />
+				<ReportCard
+					report={mockReport}
+					onDelete={vi.fn()}
+				/>
 			</ThemeProvider>
 		);
 		expect(screen.getByText(/1,000,000/)).toBeInTheDocument();
@@ -40,7 +46,10 @@ describe('ReportCard', () => {
 		const onDelete = vi.fn();
 		render(
 			<ThemeProvider theme={theme}>
-				<ReportCard report={mockReport} onDelete={onDelete} />
+				<ReportCard
+					report={mockReport}
+					onDelete={onDelete}
+				/>
 			</ThemeProvider>
 		);
 

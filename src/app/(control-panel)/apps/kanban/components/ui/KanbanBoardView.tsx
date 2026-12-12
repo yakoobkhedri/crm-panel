@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { DragDropContext, Droppable, Draggable, DropResult } from '@hello-pangea/dnd';
 import FuseLoading from '@fuse/core/FuseLoading';
 import Typography from '@mui/material/Typography';
@@ -8,7 +7,6 @@ import CardContent from '@mui/material/CardContent';
 import Chip from '@mui/material/Chip';
 import { useBoard } from '../../api/hooks/useBoard';
 import { useReorder } from '../../api/hooks/useReorder';
-import { KanbanList } from '../../api/types';
 
 type KanbanBoardViewProps = {
 	boardId: string;
@@ -105,7 +103,13 @@ function KanbanBoardView({ boardId }: KanbanBoardViewProps) {
 														<Chip
 															label={card.priority}
 															size="small"
-															color={card.priority === 'high' ? 'error' : card.priority === 'medium' ? 'warning' : 'default'}
+															color={
+																card.priority === 'high'
+																	? 'error'
+																	: card.priority === 'medium'
+																		? 'warning'
+																		: 'default'
+															}
 														/>
 														{card.assignee && (
 															<Chip

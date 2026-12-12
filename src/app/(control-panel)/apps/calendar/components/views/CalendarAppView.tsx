@@ -10,7 +10,6 @@ import FuseLoading from '@fuse/core/FuseLoading';
 import useNavigate from '@fuse/hooks/useNavigate';
 import { useEventsList } from '../../api/hooks/useEventsList';
 import { useDeleteEvent } from '../../api/hooks/useDeleteEvent';
-import EventForm from '../ui/EventForm';
 import EventCard from '../ui/EventCard';
 import EventSidebarContent from '../ui/EventSidebarContent';
 

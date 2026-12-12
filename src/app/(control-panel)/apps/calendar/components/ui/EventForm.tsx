@@ -76,7 +76,7 @@ function EventForm({ onClose, onSuccess }: EventFormProps) {
 					rows={2}
 					slotProps={{
 						input: {
-							startAdornment: <FuseSvgIcon className="mr-2 mt-2">lucide:align-left</FuseSvgIcon>
+							startAdornment: <FuseSvgIcon className="mt-2 mr-2">lucide:align-left</FuseSvgIcon>
 						}
 					}}
 				/>

@@ -3,11 +3,9 @@
 import { useEffect, useRef, useState } from 'react';
 import FusePageSimple from '@fuse/core/FusePageSimple';
 import Typography from '@mui/material/Typography';
-import Button from '@mui/material/Button';
 import TextField from '@mui/material/TextField';
 import IconButton from '@mui/material/IconButton';
 import Avatar from '@mui/material/Avatar';
-import Box from '@mui/material/Box';
 import Card from '@mui/material/Card';
 import CardHeader from '@mui/material/CardHeader';
 import CardContent from '@mui/material/CardContent';
@@ -40,6 +38,7 @@ function ChatAppView() {
 
 	const handleSend = () => {
 		if (!inputText.trim()) return;
+
 		chatWebSocket.sendMessage(inputText);
 		setInputText('');
 	};
@@ -110,9 +109,7 @@ function ChatAppView() {
 										>
 											<div
 												className={`max-w-xs rounded-lg px-4 py-2 ${
-													msg.isMine
-														? 'bg-blue-500 text-white'
-														: 'bg-gray-100 text-gray-800'
+													msg.isMine ? 'bg-blue-500 text-white' : 'bg-gray-100 text-gray-800'
 												}`}
 											>
 												<Typography className="text-sm">{msg.text}</Typography>

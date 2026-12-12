@@ -80,7 +80,7 @@ function InvoiceForm({ onClose, onSuccess }: InvoiceFormProps) {
 					rows={2}
 					slotProps={{
 						input: {
-							startAdornment: <FuseSvgIcon className="mr-2 mt-2">lucide:align-left</FuseSvgIcon>
+							startAdornment: <FuseSvgIcon className="mt-2 mr-2">lucide:align-left</FuseSvgIcon>
 						}
 					}}
 				/>
@@ -126,9 +126,7 @@ function InvoiceForm({ onClose, onSuccess }: InvoiceFormProps) {
 					<Divider />
 					<Box className="flex justify-between">
 						<Typography className="font-bold">مبلغ نهایی:</Typography>
-						<Typography className="font-bold text-primary">
-							{total.toLocaleString()} تومان
-						</Typography>
+						<Typography className="text-primary font-bold">{total.toLocaleString()} تومان</Typography>
 					</Box>
 				</Box>
 

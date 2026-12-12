@@ -6,7 +6,7 @@ export const CustomersListQueryKey = ['Customers', 'list'];
 
 export const useCustomersList = () => {
 	return useQuery<Customer[]>({
-		queryFn: customersApi .getCustomersList,
+		queryFn: customersApi.getCustomersList,
 		queryKey: CustomersListQueryKey
 	});
 };

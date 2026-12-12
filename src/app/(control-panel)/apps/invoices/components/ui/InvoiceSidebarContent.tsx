@@ -25,9 +25,7 @@ function InvoiceSidebarContent({ onClose, onSuccess, isNew = true }: InvoiceSide
 						<FuseSvgIcon>{isNew ? 'lucide:plus' : 'lucide:square-pen'}</FuseSvgIcon>
 					</Box>
 					<div>
-						<Typography className="text-lg font-bold">
-							{isNew ? 'فاکتور جدید' : 'ویرایش فاکتور'}
-						</Typography>
+						<Typography className="text-lg font-bold">{isNew ? 'فاکتور جدید' : 'ویرایش فاکتور'}</Typography>
 						<Typography
 							color="text.secondary"
 							className="text-sm"

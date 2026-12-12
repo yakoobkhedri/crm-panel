@@ -8,13 +8,13 @@ class ChatWebSocket {
 
 	connect() {
 		if (this.connected) return;
+
 		this.connected = true;
-		console.log('[Chat] WebSocket connected');
 	}
 
 	disconnect() {
 		this.connected = false;
-		console.log('[Chat] WebSocket disconnected');
+		// console.log('[Chat] WebSocket disconnected');
 	}
 
 	onMessage(handler: MessageHandler) {

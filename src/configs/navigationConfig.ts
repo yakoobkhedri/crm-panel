@@ -4,7 +4,6 @@ import en from './navigation-i18n/en';
 import fa from './navigation-i18n/fa';
 import SettingsAppNavigation from '../app/(control-panel)/apps/settings/lib/constants/SettingsAppNavigation';
 
-
 i18n.addResourceBundle('en', 'navigation', en);
 i18n.addResourceBundle('fa', 'navigation', fa);
 

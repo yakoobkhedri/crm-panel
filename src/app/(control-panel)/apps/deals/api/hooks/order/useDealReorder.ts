@@ -39,11 +39,10 @@ export function useDealReorder(DealId: string) {
 
 			updateDeal(newDeal);
 
-			DealApiService
-				.updateDealDealListOrder({
-					orderResult,
-					Deal
-				})
+			DealApiService.updateDealDealListOrder({
+				orderResult,
+				Deal
+			})
 				.catch(() => {
 					// Roll back on error
 					setDeal(Deal);
@@ -69,11 +68,10 @@ export function useDealReorder(DealId: string) {
 
 			updateDeal(newDeal);
 
-			DealApiService
-				.updateDealDealCardOrder({
-					orderResult,
-					Deal
-				})
+			DealApiService.updateDealDealCardOrder({
+				orderResult,
+				Deal
+			})
 				.catch(() => {
 					// Roll back on error
 					setDeal(Deal);

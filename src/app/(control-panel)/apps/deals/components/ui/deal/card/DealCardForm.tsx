@@ -30,13 +30,7 @@ import LabelsMenu from './toolbar/LabelsMenu';
 import MembersMenu from './toolbar/MembersMenu';
 import CheckListMenu from './toolbar/CheckListMenu';
 import OptionsMenu from './toolbar/OptionsMenu';
-import {
-	DealCard,
-	DealChecklist,
-	DealComment,
-	DealLabel,
-	DealMember
-} from '../../../../api/types';
+import { DealCard, DealChecklist, DealComment, DealLabel, DealMember } from '../../../../api/types';
 import setIn from '@/utils/setIn';
 import { useDealAppContext } from '../../../../contexts/DealAppContext/useDealAppContext';
 import { useUpdateDealDeal } from '../../../../api/hooks/deals/useUpdateDealDeal';
@@ -255,10 +249,7 @@ function DealCardForm() {
 								return typeof member === 'string' ? member : member?.name;
 							}}
 							value={cardForm.memberIds.map((id) => _.find(members, { id }))}
-							onChange={(
-								_event: SyntheticEvent<Element, Event>,
-								value: (string | DealMember)[]
-							) => {
+							onChange={(_event: SyntheticEvent<Element, Event>, value: (string | DealMember)[]) => {
 								const ids = value
 									.filter((item): item is DealMember => typeof item !== 'string')
 									.map((item) => item.id);

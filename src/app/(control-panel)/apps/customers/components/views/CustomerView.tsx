@@ -133,7 +133,12 @@ function CustomerView() {
 							<div className="flex items-center">
 								<FuseSvgIcon>lucide:activity</FuseSvgIcon>
 								<div className="ml-6 leading-6">
-									Status: {Customer.status === 'active' ? 'Active' : Customer.status === 'lead' ? 'Lead' : 'Inactive'}
+									Status:{' '}
+									{Customer.status === 'active'
+										? 'Active'
+										: Customer.status === 'lead'
+											? 'Lead'
+											: 'Inactive'}
 								</div>
 							</div>
 						)}

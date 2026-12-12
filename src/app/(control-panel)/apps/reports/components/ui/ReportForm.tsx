@@ -69,7 +69,7 @@ function ReportForm({ onClose, onSuccess }: ReportFormProps) {
 					rows={3}
 					slotProps={{
 						input: {
-							startAdornment: <FuseSvgIcon className="mr-2 mt-2">lucide:align-left</FuseSvgIcon>
+							startAdornment: <FuseSvgIcon className="mt-2 mr-2">lucide:align-left</FuseSvgIcon>
 						}
 					}}
 				/>

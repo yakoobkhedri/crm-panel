@@ -376,9 +376,7 @@ function CustomerForm(props: CustomerFormProps) {
 										fullWidth
 										slotProps={{
 											input: {
-												startAdornment: (
-													<FuseSvgIcon color="action">lucide:globe</FuseSvgIcon>
-												)
+												startAdornment: <FuseSvgIcon color="action">lucide:globe</FuseSvgIcon>
 											}
 										}}
 									/>

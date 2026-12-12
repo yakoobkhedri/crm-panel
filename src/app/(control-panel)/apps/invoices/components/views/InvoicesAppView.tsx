@@ -11,7 +11,6 @@ import FuseLoading from '@fuse/core/FuseLoading';
 import useNavigate from '@fuse/hooks/useNavigate';
 import { useInvoicesList } from '../../api/hooks/useInvoicesList';
 import { useDeleteInvoice } from '../../api/hooks/useDeleteInvoice';
-import InvoiceForm from '../ui/InvoiceForm';
 import InvoiceCard from '../ui/InvoiceCard';
 import InvoiceSidebarContent from '../ui/InvoiceSidebarContent';
 

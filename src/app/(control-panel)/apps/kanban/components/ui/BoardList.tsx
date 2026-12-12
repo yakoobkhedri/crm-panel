@@ -14,7 +14,7 @@ function BoardList({ boards }: BoardListProps) {
 				<Link
 					key={board.id}
 					to={`/apps/kanban/${board.id}`}
-					className="rounded-lg border p-4 shadow-sm hover:shadow-md transition-shadow"
+					className="rounded-lg border p-4 shadow-sm transition-shadow hover:shadow-md"
 				>
 					<div className="flex items-center gap-2">
 						<FuseSvgIcon>lucide:columns-3</FuseSvgIcon>

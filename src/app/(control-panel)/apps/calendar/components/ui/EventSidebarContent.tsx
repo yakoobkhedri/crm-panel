@@ -25,9 +25,7 @@ function EventSidebarContent({ onClose, onSuccess, isNew = true }: EventSidebarC
 						<FuseSvgIcon>{isNew ? 'lucide:plus' : 'lucide:square-pen'}</FuseSvgIcon>
 					</Box>
 					<div>
-						<Typography className="text-lg font-bold">
-							{isNew ? 'رویداد جدید' : 'ویرایش رویداد'}
-						</Typography>
+						<Typography className="text-lg font-bold">{isNew ? 'رویداد جدید' : 'ویرایش رویداد'}</Typography>
 						<Typography
 							color="text.secondary"
 							className="text-sm"
