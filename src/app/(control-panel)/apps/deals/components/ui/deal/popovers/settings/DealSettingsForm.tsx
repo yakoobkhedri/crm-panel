@@ -123,7 +123,7 @@ function DealSettingsForm(props: DealSettingsFormProps) {
 					className="px-4"
 					onClick={() => {
 						deleteDeal(Deal?.id).then(() => {
-							navigate(`/apps/Deal/Deals`);
+							navigate(`/apps/deals`);
 						});
 					}}
 				>

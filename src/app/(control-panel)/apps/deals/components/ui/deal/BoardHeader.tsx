@@ -21,7 +21,7 @@ function DealHeader() {
 						<Button
 							className="whitespace-nowrap"
 							component={NavLinkAdapter}
-							to="/apps/Deal/Deals/"
+							to="/apps/deals/"
 							startIcon={<FuseSvgIcon>lucide:columns-3</FuseSvgIcon>}
 						>
 							Deals

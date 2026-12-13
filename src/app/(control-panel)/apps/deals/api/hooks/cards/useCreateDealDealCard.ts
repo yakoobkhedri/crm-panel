@@ -1,7 +1,7 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { DealApiService } from '../../services/DealApiService';
-import { getDealDealCardsQueryKey } from './useGetDealDealCards';
-import { getDealDealQueryKey } from '../Deals/useGetDealDeal';
+import { getDealDealQueryKey } from '../deals/useGetDealDeal';
+export const getDealDealCardsQueryKey = (DealId: string) => ['Deal', 'Deals', DealId, 'Cards'];
 
 export function useCreateDealDealCard() {
 	const queryClient = useQueryClient();

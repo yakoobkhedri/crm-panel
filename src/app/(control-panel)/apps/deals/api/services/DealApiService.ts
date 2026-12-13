@@ -111,7 +111,13 @@ export const DealApiService = {
 
 	updateDealOrder: async (deal: Deal): Promise<Deal> => {
 		return api.put(`mock/deals/boards/${deal.id}`, { json: deal }).json();
-	}
+	},
+	getDealDealCards: async (DealId: string): Promise<DealCard[]> => {
+		return api.get(`mock/deals/cards`, { searchParams: { DealId } }).json();
+	},
+	deleteDealDealCard: async (cardId: string): Promise<void> => {
+		await api.delete(`mock/deals/cards/${cardId}`);
+	},
 };
 
 export default DealApiService;

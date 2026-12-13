@@ -1,12 +1,12 @@
 import { useState, useCallback, useEffect } from 'react';
 import { useQueryClient } from '@tanstack/react-query';
 import _ from 'lodash';
-import { getDealDealQueryKey } from '../Deals/useGetDealDeal';
+import { getDealDealQueryKey } from '../deals/useGetDealDeal';
 import { OrderResult, DealDeal } from '../../types';
 import { DealApiService } from '../../services/DealApiService';
 import reorder from '../../../lib/utils/reorder';
 import { reorderQuoteMap } from '../../../lib/utils/reorder';
-import { useGetDealDeal } from '../Deals/useGetDealDeal';
+import { useGetDealDeal } from '../deals/useGetDealDeal';
 export function useDealReorder(DealId: string) {
 	const queryClient = useQueryClient();
 	const { data: initialDeal } = useGetDealDeal(DealId);
