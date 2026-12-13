@@ -4,7 +4,6 @@ import profileApi from './api/profileApi';
 import uiIconsApi from './api/uiIconsApi';
 import analyticsDashboardApi from './api/analyticsDashboardApi';
 import notificationsApi from './api/notificationsApi';
-import dealsApi from './api/dealsApi';
 import appAccountSettingsApi from './api/appAccountSettingsApi';
 import appNotificationSettingsApi from './api/appNotificationSettingsApi';
 import appSecuritySettingsApi from './api/appSecuritySettingsApi';
@@ -38,7 +37,6 @@ export const worker = setupWorker(
 		...uiIconsApi,
 		...analyticsDashboardApi,
 		...notificationsApi,
-		...dealsApi,
 		...appAccountSettingsApi,
 		...appNotificationSettingsApi,
 		...appSecuritySettingsApi,

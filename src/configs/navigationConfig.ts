@@ -99,14 +99,6 @@ const navigationConfig: FuseNavItemType[] = [
 				translate: 'CHAT'
 			},
 			{
-				id: 'apps.deals',
-				title: 'Deals',
-				type: 'item',
-				icon: 'lucide:columns-3',
-				url: '/apps/deals',
-				translate: 'DEALS'
-			},
-			{
 				id: 'apps.tasks',
 				title: 'Tasks',
 				subtitle: '12 remaining tasks',
