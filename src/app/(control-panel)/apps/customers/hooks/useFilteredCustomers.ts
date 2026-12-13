@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import FuseUtils from '@fuse/utils';
 import { useSearch } from './useSearch';
 import { Customer } from '../api/types';
-import { useCustomersList } from '../api/hooks/Customers/useCustomersList';
+import { useCustomersList } from '../api/hooks/customers/useCustomersList';
 
 export function useFilteredCustomers() {
 	const { searchText } = useSearch();
