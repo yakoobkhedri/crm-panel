@@ -12,6 +12,7 @@ import { useEventsList } from '../../api/hooks/useEventsList';
 import { useDeleteEvent } from '../../api/hooks/useDeleteEvent';
 import EventCard from '../ui/EventCard';
 import EventSidebarContent from '../ui/EventSidebarContent';
+import Grid from '@mui/material/Grid';
 
 function CalendarAppView(props: { children?: React.ReactNode }) {
 	const { children } = props;
@@ -54,14 +55,17 @@ function CalendarAppView(props: { children?: React.ReactNode }) {
 				</div>
 			}
 			content={
-				<div className="flex flex-col gap-4 p-6">
-					{events?.map((event) => (
-						<EventCard
-							key={event.id}
-							event={event}
-							onDelete={() => deleteEvent(event.id)}
-						/>
-					))}
+				<div className="p-6">
+					<Grid container spacing={3}>
+						{events?.map((event) => (
+							<Grid key={event.id} size={{ xs: 12, sm: 6, md: 4 }}>
+								<EventCard
+									event={event}
+									onDelete={() => deleteEvent(event.id)}
+								/>
+							</Grid>
+						))}
+					</Grid>
 				</div>
 			}
 			rightSidebarProps={{

@@ -30,7 +30,17 @@ export default defineConfig({
 		tailwindcss(),
 	],
 	build: {
-		outDir: 'build'
+		outDir: 'build',
+		rollupOptions: {
+			output: {
+				manualChunks: {
+					'react-vendor': ['react', 'react-dom', 'react-router'],
+					'mui-vendor': ['@mui/material', '@mui/icons-material', '@emotion/react', '@emotion/styled'],
+					'query-vendor': ['@tanstack/react-query'],
+					'charts-vendor': ['apexcharts', 'react-apexcharts']
+				}
+			}
+		}
 	},
 	server: {
 		host: '0.0.0.0',

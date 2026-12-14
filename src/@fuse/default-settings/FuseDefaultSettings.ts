@@ -119,7 +119,7 @@ export const defaultThemeOptions: DefaultThemeOptions = {
 	cssVariables: true,
 	spacing: '0.5rem',
 	typography: {
-		fontFamily: ['Geist', 'Roboto', '"Helvetica"', 'Arial', 'sans-serif'].join(','),
+		fontFamily: ['Vazirmatn', 'Geist', 'Roboto', '"Helvetica"', 'Arial', 'sans-serif'].join(','),
 		fontWeightLight: 300,
 		fontWeightRegular: 400,
 		fontWeightMedium: 500
