@@ -35,9 +35,10 @@ export default defineConfig({
 			output: {
 				manualChunks: {
 					'react-vendor': ['react', 'react-dom', 'react-router'],
-					'mui-vendor': ['@mui/material', '@mui/icons-material', '@emotion/react', '@emotion/styled'],
+					'mui-vendor': ['@mui/material', '@mui/icons-material'],
 					'query-vendor': ['@tanstack/react-query'],
-					'charts-vendor': ['apexcharts', 'react-apexcharts']
+					'charts-vendor': ['apexcharts', 'react-apexcharts'],
+					'form-vendor': ['react-hook-form', 'zod']
 				}
 			}
 		}
