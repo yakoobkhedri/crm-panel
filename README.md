@@ -6,7 +6,7 @@
 
 ## 🚀 Demo
 
-🔗 **Live Demo:** [https://crm-panel.vercel.app](https://crm-panel.vercel.app)
+🔗 **Live Demo:** [https://crm-panel-l1hs5jffj-yakkobkhedrii-gmailcoms-projects.vercel.app/](https://crm-panel-l1hs5jffj-yakkobkhedrii-gmailcoms-projects.vercel.app/)
 
 ## ✨ Features
 

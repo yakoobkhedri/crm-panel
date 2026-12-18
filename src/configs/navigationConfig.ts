@@ -86,7 +86,7 @@ const navigationConfig: FuseNavItemType[] = [
 				id: 'apps.charts',
 				title: 'Charts',
 				type: 'item',
-				icon: 'lucide:line-chart',
+				icon: 'lucide:chart-column',
 				url: '/apps/charts',
 				translate: 'CHARTS'
 			},
