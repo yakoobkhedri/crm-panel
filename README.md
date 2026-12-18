@@ -8,6 +8,30 @@
 
 🔗 **Live Demo:** [https://crm-panel-l1hs5jffj-yakkobkhedrii-gmailcoms-projects.vercel.app/](https://crm-panel-l1hs5jffj-yakkobkhedrii-gmailcoms-projects.vercel.app/)
 
+### Dashboard
+![Dashboard](public/screenshots/dashboard.png)
+
+### Customers
+![Customers](public/screenshots/customers.png)
+
+### Reports
+![Reports](public/screenshots/reports.png)
+
+### Charts
+![Charts](public/screenshots/charts.png)
+
+### Kanban
+![Kanban](public/screenshots/kanban.png)
+
+### Calander
+![Calander](public/screenshots/calander.png)
+
+### Products
+![Products](public/screenshots/products.png)
+
+### Invoices
+![Invoices](public/screenshots/invoices.png)
+
 ## ✨ Features
 
 - **Customers Management** — CRUD مشتریان با فرم‌های پیشرفته
