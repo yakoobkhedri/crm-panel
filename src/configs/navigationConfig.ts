@@ -90,6 +90,7 @@ const navigationConfig: FuseNavItemType[] = [
 				url: '/apps/charts',
 				translate: 'CHARTS'
 			},
+			
 			{
 				id: 'apps.chat',
 				title: 'Chat',
